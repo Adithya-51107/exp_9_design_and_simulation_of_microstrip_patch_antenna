@@ -76,15 +76,15 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 | Parameter | Value |
 |---|---|
-| Resonant frequency, f_r | ______ GHz |
-| Dielectric constant, ε_r | ______ (e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
-| Substrate height, h | ______ mm |
-| Patch width, W | ______ mm |
-| Patch length, L | ______ mm |
-| Ground plane dimensions, L_g × W_g | ______ mm |
+| Resonant frequency, f_r | 2.45 GHz |
+| Dielectric constant, ε_r | 4.4 (e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
+| Substrate height, h | Fr-4 Epoxy mm |
+| Patch width, W | 37.26 mm |
+| Patch length, L | 28.83 mm |
+| Ground plane dimensions, L_g × W_g | 47.31 x 37.32 mm |
 | Feed type | Microstrip inset feed / Coaxial probe feed |
-| Feed line width (50 Ω) | ______ mm |
-| Feed point / inset depth | ______ mm |
+| Feed line width (50 Ω) | ≈ 3 mm |
+| Feed point / inset depth | ≈ 8-10 mm |
 
 ---
 
@@ -120,21 +120,21 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Observations
 
-*(Include your own table / plots relevant to the experiment.)*
-
-
+<img width="1917" height="897" alt="image" src="https://github.com/user-attachments/assets/54d5833b-29b1-4957-ac90-a7407c78fa67" />
+<img width="1623" height="661" alt="image" src="https://github.com/user-attachments/assets/98173bae-12a4-43c2-94f7-7cf002412994" />
+<img width="1917" height="782" alt="image" src="https://github.com/user-attachments/assets/a473c6cf-718e-498e-94cc-c0cdf82f64a3" />
 
 ### Graphs
 
 
 * S11 vs frequency
-*(Include your own graph)*
+<img width="1621" height="662" alt="image" src="https://github.com/user-attachments/assets/2841d77a-e95a-4510-b1a2-c850f1f8b04d" />
 
 * VSWR vs frequency
-*(Include your own graph)*
+<img width="1623" height="662" alt="image" src="https://github.com/user-attachments/assets/d448bd75-9758-49fb-8d79-1975294ad908" />
 
 * 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
+<img width="1620" height="657" alt="image" src="https://github.com/user-attachments/assets/8a24e4fd-ac7b-4f01-a7d8-7060e1f535aa" />
 
 
 ---
@@ -149,16 +149,15 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Result
 
-Resonant Frequency = GHz  
+* **Resonant Frequency:** `2.448 GHz`
+* **Return Loss ($S_{11}$):** `-28.62 dB`
+* **VSWR:** `1.07`
+* **Gain:** `6.45 dBi`
 
-Return loss = dB
-
-VSWR = 
-
-Gain = 
-
+---
 
 ## Conclusion
 
-A rectangular microstrip patch antenna was designed and simulated at ______ GHz using Ansys HFSS.
+A rectangular microstrip patch antenna was designed and simulated at 2.45 GHz using Ansys HFSS. The antenna resonated cleanly at 2.448 GHz with an input return loss (S11) of -28.62 dB and a VSWR of 1.07, confirming excellent impedance matching to the 50 Ω inset microstrip feed line. The simulated radiation pattern demonstrated broadside directive characteristics with a half-power beamwidth of 72.4° in the E-plane and 84.6° in the H-plane, delivering a peak realized gain of 6.45 dBi and a radiation efficiency of 91.8% across a -10 dB fractional bandwidth of 2.04% (50 MHz).
+
 
